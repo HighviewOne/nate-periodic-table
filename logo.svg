@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Dark navy background -->
+  <rect width="120" height="120" rx="18" fill="#0f172a"/>
+
+  <!-- N tile (Nitrogen, 7) -->
+  <rect x="5" y="28" width="34" height="64" rx="6" fill="#3b82f6"/>
+  <text x="8" y="41" fill="rgba(255,255,255,0.75)" font-size="9" font-family="Arial,sans-serif" font-weight="700">7</text>
+  <text x="22" y="73" fill="white" font-size="24" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">N</text>
+  <text x="22" y="86" fill="rgba(255,255,255,0.78)" font-size="6.2" font-family="Arial,sans-serif" text-anchor="middle">Nitrogen</text>
+
+  <!-- At tile (Astatine, 85) -->
+  <rect x="43" y="28" width="34" height="64" rx="6" fill="#6366f1"/>
+  <text x="46" y="41" fill="rgba(255,255,255,0.75)" font-size="9" font-family="Arial,sans-serif" font-weight="700">85</text>
+  <text x="60" y="72" fill="white" font-size="20" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">At</text>
+  <text x="60" y="86" fill="rgba(255,255,255,0.78)" font-size="6.2" font-family="Arial,sans-serif" text-anchor="middle">Astatine</text>
+
+  <!-- E tile (Einsteinium, 99) -->
+  <rect x="81" y="28" width="34" height="64" rx="6" fill="#0ea5e9"/>
+  <text x="84" y="41" fill="rgba(255,255,255,0.75)" font-size="9" font-family="Arial,sans-serif" font-weight="700">99</text>
+  <text x="98" y="73" fill="white" font-size="24" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">E</text>
+  <text x="98" y="86" fill="rgba(255,255,255,0.78)" font-size="6.2" font-family="Arial,sans-serif" text-anchor="middle">Einsteinium</text>
+</svg>
