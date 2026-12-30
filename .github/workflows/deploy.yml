@@ -22,11 +22,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Remove stale CNAME (points to a domain this repo does not control)
-        run: rm -f CNAME
+      - name: Collect site files
+        # publish only what the page uses, not scripts, configs or docs
+        run: |
+          mkdir _site
+          cp -r index.html script.js three.min.js logo.svg robots.txt LICENSE css js images _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

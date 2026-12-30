@@ -19,9 +19,9 @@ export const translations = {
     },
     mobile: {
       desktopOnlyTitle: "Desktop Experience Only",
-      desktopOnlyText: "Please access Zperiod on a desktop browser.",
+      desktopOnlyText: "Please access NAtE on a desktop browser.",
       rotateTitle: "Rotate Your iPad",
-      rotateText: "Zperiod is best experienced in landscape mode. Please rotate your device.",
+      rotateText: "NAtE is best experienced in landscape mode. Please rotate your device.",
     },
     aria: {
       changeLanguage: "Change language",
@@ -141,7 +141,7 @@ export const translations = {
       density: "Density",
       energy: "Energy",
       sendSuggestion: "Send a Suggestion",
-      suggestHint: "Help us improve Zperiod — pick a topic or write your own.",
+      suggestHint: "Help us improve NAtE — pick a topic or write your own.",
       sendBtnText: "Send",
       preferences: "Preferences",
       appearance: "Appearance",
@@ -556,13 +556,13 @@ export const translations = {
     },
     assistant: {
       fabAriaOpen: "Open AI Assistant",
-      name: "Zperiod AI",
+      name: "NAtE AI",
       status: "Chemistry Assistant",
       closeAria: "Close assistant",
       stopAria: "Stop generation",
       inputPlaceholder: "Ask a chemistry question...",
       sendAria: "Send message",
-      welcomeLine1: "Welcome to Zperiod AI. How can I assist you with chemistry today?",
+      welcomeLine1: "Welcome to NAtE AI. How can I assist you with chemistry today?",
       welcomeLine2: "You can ask me directly to:",
       welcomeMolar: "Calculate molar mass (e.g., H2O)",
       welcomeBalance: "Balance equations (e.g., Fe + O2 -> Fe2O3)",
@@ -646,9 +646,9 @@ export const translations = {
     },
     mobile: {
       desktopOnlyTitle: "仅支持桌面端体验",
-      desktopOnlyText: "请在桌面浏览器中访问 Zperiod。",
+      desktopOnlyText: "请在桌面浏览器中访问 NAtE。",
       rotateTitle: "请横屏使用",
-      rotateText: "Zperiod 在横屏模式下体验更佳，请旋转您的设备。",
+      rotateText: "NAtE 在横屏模式下体验更佳，请旋转您的设备。",
     },
     aria: {
       changeLanguage: "切换语言",
@@ -768,7 +768,7 @@ export const translations = {
       density: "密度",
       energy: "能量",
       sendSuggestion: "发送反馈",
-      suggestHint: "帮助我们改进 Zperiod — 选择一个话题或自由输入。",
+      suggestHint: "帮助我们改进 NAtE — 选择一个话题或自由输入。",
       sendBtnText: "发送",
       preferences: "高级能力",
       appearance: "外观设置",
@@ -1184,13 +1184,13 @@ export const translations = {
     },
     assistant: {
       fabAriaOpen: "打开 AI 助手",
-      name: "Zperiod AI",
+      name: "NAtE AI",
       status: "化学助手",
       closeAria: "关闭助手",
       stopAria: "停止生成",
       inputPlaceholder: "输入一个化学问题...",
       sendAria: "发送消息",
-      welcomeLine1: "欢迎使用 Zperiod AI。今天想了解什么化学内容？",
+      welcomeLine1: "欢迎使用 NAtE AI。今天想了解什么化学内容？",
       welcomeLine2: "你可以直接让我：",
       welcomeMolar: "计算摩尔质量（例如 H2O）",
       welcomeBalance: "配平化学方程式（例如 Fe + O2 -> Fe2O3）",
@@ -1274,9 +1274,9 @@ export const translations = {
     },
     mobile: {
       desktopOnlyTitle: "Experience reservee au bureau",
-      desktopOnlyText: "Veuillez acceder a Zperiod depuis un navigateur sur ordinateur.",
+      desktopOnlyText: "Veuillez acceder a NAtE depuis un navigateur sur ordinateur.",
       rotateTitle: "Tournez votre iPad",
-      rotateText: "Zperiod est optimisé en mode paysage. Veuillez tourner votre appareil.",
+      rotateText: "NAtE est optimisé en mode paysage. Veuillez tourner votre appareil.",
     },
     aria: {
       changeLanguage: "Changer la langue",
@@ -1394,7 +1394,7 @@ export const translations = {
       density: "Densite",
       energy: "Energie",
       sendSuggestion: "Envoyer une suggestion",
-      suggestHint: "Aidez-nous a ameliorer Zperiod — choisissez un sujet ou ecrivez votre idee.",
+      suggestHint: "Aidez-nous a ameliorer NAtE — choisissez un sujet ou ecrivez votre idee.",
       chipMoreData: "Plus de donnees",
       chipBugReport: "Signaler un bug",
       chipNewTool: "Nouvel outil",
@@ -1764,13 +1764,13 @@ export const translations = {
     },
     assistant: {
       fabAriaOpen: "Ouvrir l'assistant IA",
-      name: "Zperiod AI",
+      name: "NAtE AI",
       status: "Assistant de chimie",
       closeAria: "Fermer l'assistant",
       stopAria: "Arreter la generation",
       inputPlaceholder: "Posez une question de chimie...",
       sendAria: "Envoyer le message",
-      welcomeLine1: "Bienvenue sur Zperiod AI. Comment puis-je vous aider en chimie aujourd'hui ?",
+      welcomeLine1: "Bienvenue sur NAtE AI. Comment puis-je vous aider en chimie aujourd'hui ?",
       welcomeLine2: "Vous pouvez me demander directement de :",
       welcomeMolar: "Calculer une masse molaire (ex. H2O)",
       welcomeBalance: "Equilibrer des equations (ex. Fe + O2 -> Fe2O3)",
@@ -1950,7 +1950,7 @@ translations["zh-Hant"] = deepMerge(translations.zh, {
     globalUnits: "全域單位",
     temperature: "溫度",
     sendSuggestion: "送出建議",
-    suggestHint: "幫助我們改進 Zperiod — 選擇主題或自由輸入。",
+    suggestHint: "幫助我們改進 NAtE — 選擇主題或自由輸入。",
     chipMoreData: "更多資料",
     chipBugReport: "問題回報",
     chipNewTool: "新工具",
@@ -2292,9 +2292,9 @@ translations.ru = deepMerge(translations.en, {
   },
   mobile: {
     desktopOnlyTitle: "Только для компьютера",
-    desktopOnlyText: "Пожалуйста, откройте Zperiod в браузере на компьютере.",
+    desktopOnlyText: "Пожалуйста, откройте NAtE в браузере на компьютере.",
     rotateTitle: "Поверните iPad",
-    rotateText: "Zperiod лучше работает в альбомном режиме. Пожалуйста, поверните устройство.",
+    rotateText: "NAtE лучше работает в альбомном режиме. Пожалуйста, поверните устройство.",
   },
   aria: {
     changeLanguage: "Сменить язык",
@@ -2412,7 +2412,7 @@ translations.ru = deepMerge(translations.en, {
     density: "Плотность",
     energy: "Энергия",
     sendSuggestion: "Отправить предложение",
-    suggestHint: "Помогите улучшить Zperiod — выберите тему или напишите свою.",
+    suggestHint: "Помогите улучшить NAtE — выберите тему или напишите свою.",
     suggestPlaceholder: "Введите свое предложение...",
     chipMoreData: "Больше данных",
     chipBugReport: "Сообщить о баге",
@@ -2833,9 +2833,9 @@ translations.fa = deepMerge(translations.en, {
   },
   mobile: {
     desktopOnlyTitle: "فقط نسخه دسکتاپ",
-    desktopOnlyText: "لطفا Zperiod را در مرورگر دسکتاپ باز کنید.",
+    desktopOnlyText: "لطفا NAtE را در مرورگر دسکتاپ باز کنید.",
     rotateTitle: "آیپد را بچرخانید",
-    rotateText: "Zperiod در حالت افقی بهتر عمل می‌کند. لطفاً دستگاه خود را بچرخانید.",
+    rotateText: "NAtE در حالت افقی بهتر عمل می‌کند. لطفاً دستگاه خود را بچرخانید.",
   },
   aria: {
     changeLanguage: "تغییر زبان",
@@ -2953,7 +2953,7 @@ translations.fa = deepMerge(translations.en, {
     density: "چگالی",
     energy: "انرژی",
     sendSuggestion: "ارسال پیشنهاد",
-    suggestHint: "به ما کمک کنید Zperiod را بهتر کنیم — یک موضوع انتخاب کنید یا پیشنهاد خودتان را بنویسید.",
+    suggestHint: "به ما کمک کنید NAtE را بهتر کنیم — یک موضوع انتخاب کنید یا پیشنهاد خودتان را بنویسید.",
     suggestPlaceholder: "پیشنهاد خود را بنویسید...",
     changelog: "تغییرات",
     chipMoreData: "داده بیشتر",
@@ -3374,9 +3374,9 @@ translations.ur = deepMerge(translations.en, {
   },
   mobile: {
     desktopOnlyTitle: "صرف ڈیسک ٹاپ تجربہ",
-    desktopOnlyText: "براہ کرم Zperiod کو ڈیسک ٹاپ براؤزر میں کھولیں۔",
+    desktopOnlyText: "براہ کرم NAtE کو ڈیسک ٹاپ براؤزر میں کھولیں۔",
     rotateTitle: "آئی پیڈ کو گھمائیں",
-    rotateText: "Zperiod لینڈ اسکیپ موڈ میں بہتر کام کرتا ہے۔ براہ کرم اپنا آلہ گھمائیں۔",
+    rotateText: "NAtE لینڈ اسکیپ موڈ میں بہتر کام کرتا ہے۔ براہ کرم اپنا آلہ گھمائیں۔",
   },
   aria: {
     changeLanguage: "زبان تبدیل کریں",
@@ -3494,7 +3494,7 @@ translations.ur = deepMerge(translations.en, {
     density: "کثافت",
     energy: "توانائی",
     sendSuggestion: "تجویز بھیجیں",
-    suggestHint: "Zperiod کو بہتر بنانے میں ہماری مدد کریں — ایک موضوع منتخب کریں یا اپنی تجویز لکھیں۔",
+    suggestHint: "NAtE کو بہتر بنانے میں ہماری مدد کریں — ایک موضوع منتخب کریں یا اپنی تجویز لکھیں۔",
     chipMoreData: "مزید ڈیٹا",
     chipBugReport: "بگ رپورٹ",
     chipNewTool: "نیا اوزار",
@@ -3915,9 +3915,9 @@ translations.tl = deepMerge(translations.en, {
   },
   mobile: {
     desktopOnlyTitle: "Desktop Lamang",
-    desktopOnlyText: "Pakibuksan ang Zperiod sa desktop browser.",
+    desktopOnlyText: "Pakibuksan ang NAtE sa desktop browser.",
     rotateTitle: "I-rotate ang iyong iPad",
-    rotateText: "Mas maganda ang Zperiod sa landscape mode. Mangyaring i-rotate ang iyong device.",
+    rotateText: "Mas maganda ang NAtE sa landscape mode. Mangyaring i-rotate ang iyong device.",
   },
   aria: {
     changeLanguage: "Palitan ang wika",
@@ -4045,7 +4045,7 @@ translations.tl = deepMerge(translations.en, {
     density: "Densidad",
     energy: "Enerhiya",
     sendSuggestion: "Magpadala ng mungkahi",
-    suggestHint: "Tulungan kaming pagandahin ang Zperiod — pumili ng paksa o isulat ang sarili mong mungkahi.",
+    suggestHint: "Tulungan kaming pagandahin ang NAtE — pumili ng paksa o isulat ang sarili mong mungkahi.",
     chipMoreData: "Mas Maraming Data",
     chipBugReport: "Ulat ng Bug",
     chipNewTool: "Bagong Tool",
@@ -5530,7 +5530,7 @@ translations["en"] = deepMerge(translations["en"], {
   },
   "onboarding": {
     "phrases": [
-      "Welcome to Zperiod",
+      "Welcome to NAtE",
       "Interactive Chemistry",
       "Master the Elements",
       "Molecular Wonders"
@@ -5544,7 +5544,7 @@ translations["zh"] = deepMerge(translations["zh"], {
   },
   "onboarding": {
     "phrases": [
-      "欢迎来到 Zperiod",
+      "欢迎来到 NAtE",
       "互动化学世界",
       "探索元素奥秘",
       "分子之美"
@@ -5558,7 +5558,7 @@ translations["zh-Hant"] = deepMerge(translations["zh-Hant"], {
   },
   "onboarding": {
     "phrases": [
-      "歡迎來到 Zperiod",
+      "歡迎來到 NAtE",
       "互動化學世界",
       "探索元素奧秘",
       "分子之美"
@@ -5572,7 +5572,7 @@ translations["fr"] = deepMerge(translations["fr"], {
   },
   "onboarding": {
     "phrases": [
-      "Bienvenue sur Zperiod",
+      "Bienvenue sur NAtE",
       "Chimie Interactive",
       "Maîtrisez les éléments",
       "Merveilles moléculaires"
@@ -5586,7 +5586,7 @@ translations["ru"] = deepMerge(translations["ru"], {
   },
   "onboarding": {
     "phrases": [
-      "Добро пожаловать в Zperiod",
+      "Добро пожаловать в NAtE",
       "Интерактивная химия",
       "Изучайте элементы",
       "Молекулярные чудеса"
@@ -5600,7 +5600,7 @@ translations["fa"] = deepMerge(translations["fa"], {
   },
   "onboarding": {
     "phrases": [
-      "به Zperiod خوش آمدید",
+      "به NAtE خوش آمدید",
       "شیمی تعاملی",
       "تسلط بر عناصر",
       "عجایب مولکولی"
@@ -5614,7 +5614,7 @@ translations["ur"] = deepMerge(translations["ur"], {
   },
   "onboarding": {
     "phrases": [
-      "Zperiod میں خوش آمدید",
+      "NAtE میں خوش آمدید",
       "انٹرایکٹو کیمسٹری",
       "عناصر پر مہارت",
       "مالیکیولی عجائبات"
@@ -5628,7 +5628,7 @@ translations["tl"] = deepMerge(translations["tl"], {
   },
   "onboarding": {
     "phrases": [
-      "Maligayang pagdating sa Zperiod",
+      "Maligayang pagdating sa NAtE",
       "Interactive na Chemistry",
       "Kabisaduhin ang mga Elemento",
       "Mga kamangha-manghang molekular"

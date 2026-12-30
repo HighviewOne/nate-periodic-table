@@ -2,7 +2,7 @@
 import { t, setLang } from "./langController.js";
 
 /**
- * Enhanced Onboarding Flow for Zperiod 2.0
+ * Enhanced Onboarding Flow for NAtE 2.0
  */
 export function initOnboardingFlow() {
   const overlay = document.createElement("div");
@@ -191,8 +191,8 @@ export function initOnboardingFlow() {
     
     <div id="animation-stage" style="display:flex; flex-direction:column; align-items:center;">
         <div class="logo-container" id="onboarding-logo">
-          <img src="logo.svg" class="logo-z" alt="Z">
-          <span class="logo-text">Zperiod</span>
+          <img src="logo.svg" class="logo-z" alt="">
+          <span class="logo-text">NAtE</span>
         </div>
         
         <div class="start-btn-container" id="start-btn-box">
@@ -245,7 +245,7 @@ export function initOnboardingFlow() {
     });
 
     if (allPhrases.length === 0) {
-        allPhrases.push("Zperiod", "Chemistry", "Atom", "Molecule");
+        allPhrases.push("NAtE", "Chemistry", "Atom", "Molecule");
     }
 
     const createItem = () => {

@@ -1,4 +1,4 @@
-# 🧪 Zperiod
+# 🧪 NAtE
 
 <div align="center">
 
@@ -193,9 +193,9 @@ Zperiod follows modern design principles:
 
 ## 🛡️ License
 
-© 2026 Philip. All rights reserved.
+MIT, see [LICENSE](LICENSE).
 
-This project is created for educational purposes. Unauthorized copying, modification, or redistribution without explicit permission is prohibited.
+NAtE is a personalized version of [Zperiod](https://github.com/Zhilips/Zperiod) by Philip Zhao, who released it under the MIT License.
 
 ---
 
@@ -213,6 +213,5 @@ This project is created for educational purposes. Unauthorized copying, modifica
 
 *Stop memorizing — start visualizing.*
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Zperiod)
 
 </div>

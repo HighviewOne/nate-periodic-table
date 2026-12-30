@@ -2767,7 +2767,7 @@ export function showModal(element) {
   }
   modal.classList.add("active");
   initElementTutorial();
-  document.title = `Zperiod - ${localizeElementName(element)}`;
+  document.title = `NAtE - ${localizeElementName(element)}`;
   document.body.classList.add("hide-nav");
   if (isSimplifiedView) {
     const slider = document.querySelector(".cards-slider");
@@ -3031,7 +3031,7 @@ export function initModalUI() {
   function closeElementModal() {
     modal.classList.remove("active");
     document.body.classList.remove("hide-nav");
-    document.title = "Zperiod";
+    document.title = "NAtE";
     clearHeadlineResizeHandler();
     cleanup3D(true);
     atomContainer.classList.remove("visible");
